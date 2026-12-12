@@ -36,7 +36,16 @@ CLASS_PATH = MODEL_DIR / "class_names.json"
 IMAGE_SIZE = (224, 224)
 BATCH_SIZE = 16
 EPOCHS = 12
+# Tahap 2: buka sebagian akhir backbone dengan learning rate kecil (100x16: 91,0% vs 60x8: 89,6%).
+FINE_TUNE_EPOCHS = 16
+FINE_TUNE_LAYERS = 100
 SEED = 42
+# Ambang "belum yakin" per kelas dipilih supaya presisi tiap kelas >= nilai ini di data valid.
+TARGET_PRECISION = 0.95
+BACKBONES = {
+    name: getattr(keras.applications, name)
+    for name in ("MobileNetV2", "EfficientNetV2B0", "EfficientNetV2B1", "EfficientNetV2B2")
+}
 
 CLASS_NAMES = [
     "bercak ungu",
@@ -68,6 +77,18 @@ def parse_args(argv=None):
         ),
     )
 
+    parser.add_argument(
+        "--model-dir",
+        type=Path,
+        default=MODEL_DIR,
+        help="Folder output model + laporan. Default: model produksi backend/models.",
+    )
+    parser.add_argument("--epochs", type=int, default=EPOCHS)
+    parser.add_argument("--fine-tune-epochs", type=int, default=FINE_TUNE_EPOCHS)
+    parser.add_argument("--fine-tune-layers", type=int, default=FINE_TUNE_LAYERS)
+    # EfficientNetV2B0: 89,6% vs MobileNetV2 87,0% di test yang sama (dataset v4, 1721 gambar).
+    parser.add_argument("--backbone", choices=sorted(BACKBONES), default="EfficientNetV2B0")
+
     return parser.parse_args(argv)
 
 
@@ -86,10 +107,13 @@ def resolve_dataset_dir(cli_value=None):
 
 
 def main():
-    global DATASET_DIR
+    global DATASET_DIR, MODEL_DIR, MODEL_PATH, CLASS_PATH
 
     args = parse_args()
     DATASET_DIR = resolve_dataset_dir(args.dataset_dir)
+    MODEL_DIR = args.model_dir
+    MODEL_PATH = MODEL_DIR / MODEL_PATH.name
+    CLASS_PATH = MODEL_DIR / CLASS_PATH.name
 
     print("=" * 50)
     print("TRAINING MODEL DAUNAI")
@@ -165,8 +189,21 @@ def main():
         )
         return images, labels
 
+    # Augmentasi hanya untuk train: meniru variasi foto HP di lahan (sudut, jarak, cahaya, kontras),
+    # supaya model belajar bentuk bercak, bukan gaya kamera dataset sumbernya.
+    augment = keras.Sequential([
+        layers.RandomFlip("horizontal_and_vertical", seed=SEED),
+        layers.RandomRotation(0.1, seed=SEED),
+        layers.RandomZoom((-0.25, 0.1), seed=SEED),
+        layers.RandomContrast(0.25, seed=SEED),
+        layers.RandomBrightness(0.25, value_range=(0, 255), seed=SEED),
+    ])
+
+    def augment_preprocess(images, labels):
+        return preprocess(augment(images, training=True), labels)
+
     train_ds = train_ds.map(
-        preprocess, num_parallel_calls=tf.data.AUTOTUNE
+        augment_preprocess, num_parallel_calls=tf.data.AUTOTUNE
     ).prefetch(tf.data.AUTOTUNE)
 
     valid_ds = valid_ds.map(
@@ -181,9 +218,9 @@ def main():
     # MEMBANGUN MODEL MOBILENETV2
     # ==========================================
 
-    print("\nMemuat MobileNetV2...")
+    print(f"\nMemuat {args.backbone}...")
 
-    base_model = keras.applications.MobileNetV2(
+    base_model = BACKBONES[args.backbone](
         input_shape=(*IMAGE_SIZE, 3),
         include_top=False,
         weights="imagenet",
@@ -194,7 +231,12 @@ def main():
 
     inputs = keras.Input(shape=(*IMAGE_SIZE, 3))
 
-    x = base_model(inputs, training=False)
+    x = inputs
+    if args.backbone != "MobileNetV2":
+        # Input tetap diproses seperti MobileNetV2 ([-1, 1]) agar detector/views.py tidak berubah;
+        # EfficientNetV2 membawa preprocessing sendiri dan butuh 0-255.
+        x = layers.Rescaling(127.5, offset=127.5)(x)
+    x = base_model(x, training=False)
     x = layers.GlobalAveragePooling2D()(x)
     x = layers.Dropout(0.25)(x)
     outputs = layers.Dense(
@@ -239,14 +281,47 @@ def main():
         ),
     ]
 
+    # Bobot kelas seimbang: kelas kecil (embun bulu, hawar daun) tidak kalah oleh kelas besar.
+    counts = [len(list((DATASET_DIR / "train" / c).iterdir())) for c in CLASS_NAMES]
+    class_weight = {i: sum(counts) / (len(counts) * n) for i, n in enumerate(counts)}
+    print("Bobot kelas:", {CLASS_NAMES[i]: round(w, 3) for i, w in class_weight.items()})
+
     print("\nMulai training...")
 
     history = model.fit(
         train_ds,
         validation_data=valid_ds,
-        epochs=EPOCHS,
+        epochs=args.epochs,
         callbacks=callbacks,
-    )
+        class_weight=class_weight,
+    ).history
+
+    if args.fine_tune_epochs > 0:
+        print(f"\nFine-tune {args.fine_tune_layers} layer terakhir backbone...")
+        base_model.trainable = True
+        for layer in base_model.layers[:-args.fine_tune_layers]:
+            layer.trainable = False
+        # BatchNorm tetap beku: dengan batch 16 statistiknya terlalu bising untuk dilatih ulang.
+        for layer in base_model.layers:
+            if isinstance(layer, layers.BatchNormalization):
+                layer.trainable = False
+
+        model.compile(
+            optimizer=keras.optimizers.Adam(learning_rate=1e-5),
+            loss="sparse_categorical_crossentropy",
+            metrics=["accuracy"],
+        )
+        done = len(history["loss"])
+        # ModelCheckpoint mengingat val_loss terbaik tahap 1, jadi model hanya ditimpa bila membaik.
+        fine = model.fit(
+            train_ds,
+            validation_data=valid_ds,
+            initial_epoch=done,
+            epochs=done + args.fine_tune_epochs,
+            callbacks=callbacks,
+            class_weight=class_weight,
+        ).history
+        history = {key: history[key] + fine[key] for key in history}
 
     # ==========================================
     # SIMPAN RIWAYAT TRAINING
@@ -259,13 +334,13 @@ def main():
 
         writer.writerow(["epoch", "accuracy", "loss", "val_accuracy", "val_loss"])
 
-        for i in range(len(history.history["loss"])):
+        for i in range(len(history["loss"])):
             writer.writerow([
                 i + 1,
-                history.history["accuracy"][i],
-                history.history["loss"][i],
-                history.history["val_accuracy"][i],
-                history.history["val_loss"][i],
+                history["accuracy"][i],
+                history["loss"][i],
+                history["val_accuracy"][i],
+                history["val_loss"][i],
             ])
 
     print(f"Riwayat training tersimpan: {history_path}")
@@ -368,6 +443,23 @@ def main():
     print(f"\nClassification report: {report_path}")
     print(f"Confusion matrix CSV: {cm_path}")
     print(f"Confusion matrix gambar: {image_path}")
+
+    # Ambang per kelas untuk detector/views.py, dihitung di data valid dengan flip TTA seperti di views.py.
+    flipped = valid_ds.map(lambda images, labels: (tf.reverse(images, axis=[2]), labels))
+    v_true = np.concatenate([labels.numpy() for _, labels in valid_ds])
+    v_scores = (best_model.predict(valid_ds, verbose=0) + best_model.predict(flipped, verbose=0)) / 2
+    v_pred, v_conf = v_scores.argmax(axis=1), v_scores.max(axis=1)
+    thresholds = {}
+    for index, name in enumerate(CLASS_NAMES):
+        thresholds[name] = 0.99
+        for limit in np.arange(0.30, 0.991, 0.01):
+            mask = (v_pred == index) & (v_conf >= limit)
+            if mask.sum() >= 5 and np.mean(v_true[mask] == index) >= TARGET_PRECISION:
+                thresholds[name] = round(float(limit), 2)
+                break
+    with open(MODEL_DIR / "ambang_kelas.json", "w", encoding="utf-8") as file:
+        json.dump(thresholds, file, ensure_ascii=False, indent=4)
+    print("Ambang belum yakin per kelas:", thresholds)
 
     # Simpan urutan label agar backend tidak salah
     # menerjemahkan indeks prediksi menjadi nama kelas.

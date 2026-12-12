@@ -262,7 +262,9 @@ async function renderResult(result, blob) {
     const confidence = getConfidence(result);
     const info = diseaseInfo[disease.toLowerCase().trim()];
 
-    $("disease").textContent = disease;
+    $("disease").textContent = result.uncertain
+        ? "Tidak dikenali"
+        : disease;
     $("confidence").textContent = `${confidence.toFixed(2)}%`;
     const confidenceBar = $("confidenceBar");
 
@@ -270,7 +272,9 @@ async function renderResult(result, blob) {
         confidenceBar.style.width = `${Math.max(0, Math.min(100, confidence))}%`;
     }
 
-    $("description").textContent = info
+    $("description").textContent = result.uncertain
+        ? "Model belum yakin. Foto ulang lebih dekat ke bagian daun yang bergejala, dengan cahaya terang dan latar polos."
+        : info
         ? info.description
         : "Informasi untuk kelas ini belum tersedia.";
 
@@ -401,12 +405,7 @@ async function runLiveDetection() {
             return;
         }
 
-        const canvas = document.createElement("canvas");
-        canvas.width = camera.videoWidth;
-        canvas.height = camera.videoHeight;
-
-        const context = canvas.getContext("2d");
-        context.drawImage(camera, 0, 0);
+        const canvas = cameraCenterCanvas();
 
         const frameBlob = await new Promise(resolve => {
             canvas.toBlob(resolve, "image/jpeg", 0.8);
@@ -431,7 +430,7 @@ async function runLiveDetection() {
 
         $("resultBadge").textContent = "LIVE";
         $("cameraMessage").textContent =
-            `Prediksi: ${disease} · Confidence: ${confidence.toFixed(2)}%`;
+            `Prediksi: ${result.uncertain ? "tidak dikenali" : disease} · Confidence: ${confidence.toFixed(2)}%`;
         setApiStatus(true, "API terhubung");
 
     } catch (error) {
@@ -452,14 +451,41 @@ async function runLiveDetection() {
 }
 
 
+// Hanya kotak tengah yang dikirim: tangan, wajah, dan bingkai di tepi membuat model menebak bercak ungu.
+const CAMERA_BOX = 0.7;
+
+function cameraCenterCanvas() {
+    const side = Math.round(Math.min(camera.videoWidth, camera.videoHeight) * CAMERA_BOX);
+    const canvas = document.createElement("canvas");
+    canvas.width = canvas.height = side;
+    canvas.getContext("2d").drawImage(camera, (camera.videoWidth - side) / 2, (camera.videoHeight - side) / 2, side, side, 0, 0, side, side);
+    return canvas;
+}
+
+// Kotak panduan di atas video, sama dengan area yang dikirim ke model.
+camera.addEventListener("loadedmetadata", () => {
+    const parent = camera.parentElement;
+    if (parent.querySelector(".camera-guide")) return;
+    if (getComputedStyle(parent).position === "static") parent.style.position = "relative";
+    const guide = document.createElement("div");
+    guide.className = "camera-guide";
+    guide.setAttribute("aria-hidden", "true");
+    Object.assign(guide.style, { position: "absolute", pointerEvents: "none", border: "3px dashed #7CFC9A", borderRadius: "8px", aspectRatio: "1", left: "50%", top: "50%", transform: "translate(-50%, -50%)" });
+    const update = () => {
+        const side = Math.min(camera.clientWidth, camera.clientHeight) * CAMERA_BOX;
+        guide.style.width = `${side}px`;
+        guide.style.left = `${camera.offsetLeft + camera.clientWidth / 2}px`;
+        guide.style.top = `${camera.offsetTop + camera.clientHeight / 2}px`;
+    };
+    update(); window.addEventListener("resize", update);
+    parent.appendChild(guide);
+});
+
 // Ambil foto saat kamera aktif dan jalankan analisis langsung.
 captureButton.addEventListener("click", async () => {
     if (!cameraStream || !camera.videoWidth || analyzing) return;
 
-    const canvas = document.createElement("canvas");
-    canvas.width = camera.videoWidth;
-    canvas.height = camera.videoHeight;
-    canvas.getContext("2d").drawImage(camera, 0, 0);
+    const canvas = cameraCenterCanvas();
 
     canvas.toBlob(async (blob) => {
         if (!blob) {

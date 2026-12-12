@@ -13,6 +13,9 @@ pyOpenSSL==26.5.1
 
 # --- Model dan inference ---
 tensorflow==2.16.1
+# keras tidak dipaku oleh tensorflow 2.16; tanpa pin ini pip memasang keras 3.16+
+# yang butuh numpy>=2 (crash saat training) dan numpy di bawah dipaku 1.26.4.
+keras==3.15.0
 numpy==1.26.4
 pillow==12.3.0
 

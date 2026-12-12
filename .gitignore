@@ -36,6 +36,7 @@ datasets/
 dataset_backup*/
 dataset_bersih/
 dataset_objek_negatif/
+dataset_berkelompok/
 
 # ==========================================
 # Backup model, hasil training, dan eksperimen
@@ -117,3 +118,15 @@ riwayat_training_bersih.csv
 detector/hasil_yolo_debug.jpg
 detector/urls_before_yolo.py
 detector/views_before_yolo.py
+
+# ==========================================
+# Dataset baru, salinan sementara, model eksperimen, log training
+# ==========================================
+dataset_*/
+unduhan_dataset/
+_pasang/
+backend/models/kamera/
+backend/models/sebelum_*/
+live_log/
+*.out
+*.start

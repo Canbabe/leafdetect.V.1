@@ -152,6 +152,37 @@ sebagai satu pasangan, lalu menulis `training_history.csv`,
 di `backend/models/`. Akurasi test bukan jaminan akurasi pada kondisi kamera dan
 lapangan sebenarnya.
 
+Opsi tambahan: `--model-dir` (tulis ke folder eksperimen, bukan menimpa model
+produksi), `--backbone` (default `EfficientNetV2B0`; nama file model tetap
+`daunai_mobilenetv2.keras` agar aplikasi tidak berubah), `--epochs`,
+`--fine-tune-epochs` dan `--fine-tune-layers` (tahap 2: sebagian akhir backbone
+dibuka dengan learning rate 1e-5; `0` epoch untuk mematikan). Augmentasi (flip,
+rotasi, zoom, kontras, kecerahan) selalu aktif untuk data train.
+Model terpasang juga dilatih tanpa 79 gambar train/valid yang labelnya
+meragukan (ditebak salah dengan keyakinan ≥ 0,9 oleh model sebelumnya);
+`gabung_dataset.py` belum melakukan langkah ini.
+
+Training juga menulis `ambang_kelas.json`: ambang keyakinan per kelas (presisi
+≥ 95% di data valid). `detector/views.py` dan `diagnose_model.py` membacanya;
+prediksi di bawah ambang ditandai "belum yakin". Keduanya juga merata-ratakan
+prediksi foto asli dan versi cerminnya (flip TTA). Salin file ini bersama
+model setiap kali model diganti.
+
+### Dataset gabungan dan uji tanpa foto lapangan
+
+`gabung_dataset.py` menggabungkan dataset publik di `unduhan_dataset/` (lihat
+`unduhan_dataset/SUMBER.md`), memotong kotak label YOLO, dan menyimpan semua
+gambar 224×224 BILINEAR, sama dengan resize di `detector/views.py`.
+`--uji-sumber` menyisihkan sumber utuh dari training. Karena kamera, lahan, dan
+negaranya berbeda, akurasi di sana adalah perkiraan akurasi di lapangan:
+
+```powershell
+python gabung_dataset.py unduhan_dataset --out dataset_v3_uji_mentah --uji-sumber A_bawang_merah,J_onion_yolov12
+python cek_split_berkelompok.py dataset_v3_uji_mentah --out dataset_v3_uji
+python train_model.py --dataset-dir dataset_v3_uji --model-dir backend\models\eksperimen_v3_uji
+python diagnose_model.py dataset_v3_uji_mentah\uji_sumber --model backend\models\eksperimen_v3_uji\daunai_mobilenetv2.keras
+```
+
 ## Data yang tidak di-commit
 
 `.gitignore` mengecualikan data berikut agar tidak masuk repository publik:

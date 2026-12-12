@@ -1,0 +1,490 @@
+file,aktual,prediksi,confidence,benar
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\daun1_jpg.rf.102b.jpg,bercak ungu,sehat,0.7007,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\daun1_jpg.rf.102d.jpg,bercak ungu,bercak ungu,0.999,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\daun1_jpg.rf.102f.jpg,bercak ungu,bercak ungu,0.5724,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_15__jpg.rf.10a5.jpg,bercak ungu,bercak ungu,0.9216,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_15__jpg.rf.10a6.jpg,bercak ungu,bercak ungu,0.7787,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_15__jpg.rf.10a7.jpg,bercak ungu,bercak ungu,0.9083,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_17__jpg.rf.10a8.jpg,bercak ungu,bercak ungu,0.6059,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_17__jpg.rf.10a9.jpg,bercak ungu,bercak ungu,0.8315,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_17__jpg.rf.10aa.jpg,bercak ungu,bercak ungu,0.825,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_22__jpg.rf.10314.jpg,bercak ungu,bercak ungu,0.9194,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_23__jpg.rf.10315.jpg,bercak ungu,bercak ungu,0.6656,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10ab.jpg,bercak ungu,bercak ungu,0.9509,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10ac.jpg,bercak ungu,bercak ungu,0.8877,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10ad.jpg,bercak ungu,bercak ungu,0.7521,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10ae.jpg,bercak ungu,bercak ungu,0.8707,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10af.jpg,bercak ungu,bercak ungu,0.9139,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_26__jpg.rf.10b0.jpg,bercak ungu,embun bulu,0.3739,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_30__jpg.rf.10316.jpg,bercak ungu,embun bulu,0.533,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\edit_34__jpg.rf.104.jpg,bercak ungu,bercak ungu,0.9533,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.1018c.jpg,bercak ungu,bercak ungu,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.1018d.jpg,bercak ungu,bercak ungu,0.9841,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.1018e.jpg,bercak ungu,bercak ungu,0.9982,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.1018f.jpg,bercak ungu,bercak ungu,0.9681,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.10190.jpg,bercak ungu,bercak ungu,0.9966,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155419_jpg.rf.10191.jpg,bercak ungu,bercak ungu,0.9751,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155440_jpg.rf.10192.jpg,bercak ungu,bercak ungu,0.9741,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155440_jpg.rf.10193.jpg,bercak ungu,bercak ungu,0.9923,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155440_jpg.rf.10194.jpg,bercak ungu,bercak ungu,0.9812,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155519_jpg.rf.10195.jpg,bercak ungu,bercak ungu,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155519_jpg.rf.10196.jpg,bercak ungu,bercak ungu,0.9884,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155519_jpg.rf.10197.jpg,bercak ungu,bercak ungu,0.9911,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155600_jpg.rf.10198.jpg,bercak ungu,bercak ungu,0.7212,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155600_jpg.rf.10199.jpg,bercak ungu,bercak ungu,0.9991,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155600_jpg.rf.1019a.jpg,bercak ungu,bercak ungu,0.9995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.1019b.jpg,bercak ungu,bercak ungu,0.9877,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.1019c.jpg,bercak ungu,moler,0.8481,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.1019d.jpg,bercak ungu,moler,0.5917,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.1019e.jpg,bercak ungu,moler,0.9572,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.1019f.jpg,bercak ungu,bercak ungu,0.9796,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155627_jpg.rf.101a0.jpg,bercak ungu,bercak ungu,0.7879,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155700_jpg.rf.101a1.jpg,bercak ungu,bercak ungu,0.9968,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155700_jpg.rf.101a2.jpg,bercak ungu,bercak ungu,0.9843,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155700_jpg.rf.101a3.jpg,bercak ungu,bercak ungu,0.9879,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155748_jpg.rf.1032c.jpg,bercak ungu,bercak ungu,0.9941,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155808_jpg.rf.101a4.jpg,bercak ungu,bercak ungu,0.9994,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155808_jpg.rf.101a5.jpg,bercak ungu,bercak ungu,0.8996,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155808_jpg.rf.101a6.jpg,bercak ungu,bercak ungu,0.9823,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155822_jpg.rf.101a7.jpg,bercak ungu,bercak ungu,0.9731,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155822_jpg.rf.101a8.jpg,bercak ungu,bercak ungu,0.9984,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155822_jpg.rf.101a9.jpg,bercak ungu,bercak ungu,0.9013,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155909_jpg.rf.101ad.jpg,bercak ungu,bercak ungu,0.9927,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155909_jpg.rf.101af.jpg,bercak ungu,bercak ungu,0.996,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155952_jpg.rf.101b6.jpg,bercak ungu,bercak ungu,0.6274,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155952_jpg.rf.101b7.jpg,bercak ungu,bercak ungu,0.9988,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_155952_jpg.rf.101b8.jpg,bercak ungu,bercak ungu,0.9926,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160039_jpg.rf.101b9.jpg,bercak ungu,bercak ungu,0.9113,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160039_jpg.rf.101ba.jpg,bercak ungu,bercak ungu,0.9231,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160039_jpg.rf.101bb.jpg,bercak ungu,bercak ungu,0.9932,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160053_jpg.rf.101bc.jpg,bercak ungu,bercak ungu,0.9966,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160053_jpg.rf.101bd.jpg,bercak ungu,bercak ungu,0.9858,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160053_jpg.rf.101be.jpg,bercak ungu,bercak ungu,0.9945,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160112_jpg.rf.101bf.jpg,bercak ungu,bercak ungu,0.9442,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160112_jpg.rf.101c4.jpg,bercak ungu,bercak ungu,0.7843,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160135_jpg.rf.1032d.jpg,bercak ungu,bercak ungu,0.6491,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160146_jpg.rf.1032e.jpg,bercak ungu,bercak ungu,1.0,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160200_jpg.rf.101c5.jpg,bercak ungu,bercak ungu,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160200_jpg.rf.101c6.jpg,bercak ungu,bercak ungu,0.9796,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160200_jpg.rf.101c7.jpg,bercak ungu,bercak ungu,0.9793,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160213_jpg.rf.101c8.jpg,bercak ungu,bercak ungu,0.9828,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160213_jpg.rf.101c9.jpg,bercak ungu,bercak ungu,0.952,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160243_jpg.rf.101cb.jpg,bercak ungu,bercak ungu,0.9929,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160243_jpg.rf.101cc.jpg,bercak ungu,bercak ungu,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160300_jpg.rf.101ce.jpg,bercak ungu,bercak ungu,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160300_jpg.rf.101cf.jpg,bercak ungu,bercak ungu,0.9977,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160300_jpg.rf.101d0.jpg,bercak ungu,bercak ungu,0.9987,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160317_jpg.rf.101d1.jpg,bercak ungu,bercak ungu,0.7526,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160317_jpg.rf.101d2.jpg,bercak ungu,bercak ungu,0.9025,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_160317_jpg.rf.101d3.jpg,bercak ungu,moler,0.4391,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_162938_jpg.rf.101d4.jpg,bercak ungu,bercak ungu,0.9865,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_162938_jpg.rf.101d6.jpg,bercak ungu,bercak ungu,0.9974,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163053_jpg.rf.101d7.jpg,bercak ungu,moler,0.6974,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163053_jpg.rf.101d8.jpg,bercak ungu,bercak ungu,0.9764,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163053_jpg.rf.101d9.jpg,bercak ungu,bercak ungu,0.5002,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163053_jpg.rf.101db.jpg,bercak ungu,moler,0.7773,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163114_jpg.rf.1010.jpg,bercak ungu,bercak ungu,0.9668,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163114_jpg.rf.10f.jpg,bercak ungu,bercak ungu,0.9976,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163128_jpg.rf.101dd.jpg,bercak ungu,moler,0.7979,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163128_jpg.rf.101de.jpg,bercak ungu,bercak ungu,0.5325,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163138_jpg.rf.101e0.jpg,bercak ungu,bercak ungu,0.9922,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163138_jpg.rf.101e1.jpg,bercak ungu,bercak ungu,0.9938,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163138_jpg.rf.101e2.jpg,bercak ungu,bercak ungu,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163152_jpg.rf.101e3.jpg,bercak ungu,bercak ungu,0.9756,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163152_jpg.rf.101e5.jpg,bercak ungu,bercak ungu,0.6754,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163202_jpg.rf.101e6.jpg,bercak ungu,bercak ungu,0.9788,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163202_jpg.rf.101e7.jpg,bercak ungu,bercak ungu,0.9293,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163202_jpg.rf.101e8.jpg,bercak ungu,bercak ungu,0.9657,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163218_jpg.rf.101e9.jpg,bercak ungu,bercak ungu,0.9737,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163218_jpg.rf.101ea.jpg,bercak ungu,bercak ungu,0.5237,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163218_jpg.rf.101eb.jpg,bercak ungu,bercak ungu,0.5109,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163249_jpg.rf.1011.jpg,bercak ungu,bercak ungu,0.889,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163316_jpg.rf.1032f.jpg,bercak ungu,bercak ungu,0.8978,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163336_jpg.rf.10330.jpg,bercak ungu,bercak ungu,0.9994,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163352_jpg.rf.101ec.jpg,bercak ungu,bercak ungu,0.9991,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163352_jpg.rf.101ee.jpg,bercak ungu,bercak ungu,0.9995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163404_jpg.rf.101ef.jpg,bercak ungu,bercak ungu,0.9741,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163404_jpg.rf.101f0.jpg,bercak ungu,bercak ungu,0.9977,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163404_jpg.rf.101f1.jpg,bercak ungu,bercak ungu,0.9969,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163422_jpg.rf.1012.jpg,bercak ungu,bercak ungu,0.9432,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163422_jpg.rf.1013.jpg,bercak ungu,bercak ungu,1.0,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163439_jpg.rf.101f2.jpg,bercak ungu,bercak ungu,0.9869,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163439_jpg.rf.101f3.jpg,bercak ungu,bercak ungu,0.993,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163439_jpg.rf.101f4.jpg,bercak ungu,bercak ungu,0.8492,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163450_jpg.rf.101f5.jpg,bercak ungu,bercak ungu,0.9965,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163450_jpg.rf.101f6.jpg,bercak ungu,bercak ungu,0.9949,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163508_jpg.rf.101f8.jpg,bercak ungu,bercak ungu,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163508_jpg.rf.101f9.jpg,bercak ungu,bercak ungu,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163508_jpg.rf.101fa.jpg,bercak ungu,bercak ungu,0.998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163531_jpg.rf.10331.jpg,bercak ungu,bercak ungu,0.9785,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163531_jpg.rf.10332.jpg,bercak ungu,bercak ungu,0.8339,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163556_jpg.rf.101fb.jpg,bercak ungu,bercak ungu,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163556_jpg.rf.101fc.jpg,bercak ungu,bercak ungu,0.9909,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163556_jpg.rf.101fd.jpg,bercak ungu,bercak ungu,0.999,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163556_jpg.rf.101fe.jpg,bercak ungu,bercak ungu,0.9904,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163556_jpg.rf.10200.jpg,bercak ungu,bercak ungu,0.9951,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163616_jpg.rf.10334.jpg,bercak ungu,bercak ungu,0.9363,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163627_jpg.rf.10201.jpg,bercak ungu,bercak ungu,0.9758,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163627_jpg.rf.10202.jpg,bercak ungu,bercak ungu,0.5412,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163627_jpg.rf.10204.jpg,bercak ungu,moler,0.5261,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163627_jpg.rf.10206.jpg,bercak ungu,bercak ungu,0.6073,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163646_jpg.rf.1014.jpg,bercak ungu,bercak ungu,0.95,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163704_jpg.rf.10335.jpg,bercak ungu,bercak ungu,0.9092,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163717_jpg.rf.10336.jpg,bercak ungu,bercak ungu,0.7771,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163729_jpg.rf.10207.jpg,bercak ungu,bercak ungu,0.994,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163729_jpg.rf.10208.jpg,bercak ungu,bercak ungu,0.9995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163741_jpg.rf.1020a.jpg,bercak ungu,bercak ungu,0.817,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163741_jpg.rf.1020b.jpg,bercak ungu,bercak ungu,0.87,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163754_jpg.rf.10337.jpg,bercak ungu,moler,0.52,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163813_jpg.rf.1015.jpg,bercak ungu,bercak ungu,0.9415,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163833_jpg.rf.1020d.jpg,bercak ungu,bercak ungu,0.8418,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163833_jpg.rf.1020e.jpg,bercak ungu,bercak ungu,0.8802,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163849_jpg.rf.10210.jpg,bercak ungu,bercak ungu,0.9739,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163849_jpg.rf.10212.jpg,bercak ungu,bercak ungu,0.9481,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163849_jpg.rf.10214.jpg,bercak ungu,bercak ungu,0.784,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163849_jpg.rf.10215.jpg,bercak ungu,bercak ungu,0.9289,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163905_jpg.rf.10216.jpg,bercak ungu,bercak ungu,0.9966,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163905_jpg.rf.10218.jpg,bercak ungu,bercak ungu,0.9377,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163905_jpg.rf.1021a.jpg,bercak ungu,bercak ungu,0.969,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163905_jpg.rf.1021b.jpg,bercak ungu,hawar daun,0.4365,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163918_jpg.rf.10338.jpg,bercak ungu,bercak ungu,0.9931,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163942_jpg.rf.10339.jpg,bercak ungu,bercak ungu,0.9958,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163942_jpg.rf.1033b.jpg,bercak ungu,bercak ungu,0.9528,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163958_jpg.rf.1021c.jpg,bercak ungu,bercak ungu,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163958_jpg.rf.1021d.jpg,bercak ungu,bercak ungu,0.9972,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_163958_jpg.rf.1021e.jpg,bercak ungu,bercak ungu,0.9161,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164016_jpg.rf.10220.jpg,bercak ungu,bercak ungu,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164016_jpg.rf.10222.jpg,bercak ungu,bercak ungu,0.9961,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164016_jpg.rf.10223.jpg,bercak ungu,bercak ungu,0.8796,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164016_jpg.rf.10224.jpg,bercak ungu,bercak ungu,0.9618,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164028_jpg.rf.10225.jpg,bercak ungu,bercak ungu,0.9971,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164028_jpg.rf.10226.jpg,bercak ungu,bercak ungu,0.7321,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164040_jpg.rf.1016.jpg,bercak ungu,bercak ungu,0.9847,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164052_jpg.rf.10228.jpg,bercak ungu,bercak ungu,0.9886,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164052_jpg.rf.10229.jpg,bercak ungu,bercak ungu,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164052_jpg.rf.1022a.jpg,bercak ungu,bercak ungu,0.9776,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164101_jpg.rf.1022b.jpg,bercak ungu,bercak ungu,0.9762,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164101_jpg.rf.1022c.jpg,bercak ungu,bercak ungu,0.9958,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164101_jpg.rf.1022d.jpg,bercak ungu,bercak ungu,0.999,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164114_jpg.rf.1022e.jpg,bercak ungu,bercak ungu,0.9927,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164114_jpg.rf.1022f.jpg,bercak ungu,bercak ungu,0.9988,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164131_jpg.rf.10233.jpg,bercak ungu,bercak ungu,0.9874,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164150_jpg.rf.10234.jpg,bercak ungu,bercak ungu,1.0,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164150_jpg.rf.10235.jpg,bercak ungu,bercak ungu,1.0,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164150_jpg.rf.10236.jpg,bercak ungu,bercak ungu,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164200_jpg.rf.10238.jpg,bercak ungu,bercak ungu,0.7966,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164200_jpg.rf.10239.jpg,bercak ungu,bercak ungu,0.9493,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164213_jpg.rf.1023a.jpg,bercak ungu,bercak ungu,0.9979,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164226_jpg.rf.1023d.jpg,bercak ungu,bercak ungu,0.9965,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164226_jpg.rf.1023f.jpg,bercak ungu,bercak ungu,0.9988,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164239_jpg.rf.10240.jpg,bercak ungu,bercak ungu,0.9987,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164239_jpg.rf.10241.jpg,bercak ungu,bercak ungu,0.8561,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164248_jpg.rf.1033c.jpg,bercak ungu,bercak ungu,0.5036,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164248_jpg.rf.1033d.jpg,bercak ungu,bercak ungu,0.995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164308_jpg.rf.1033e.jpg,bercak ungu,bercak ungu,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164320_jpg.rf.10243.jpg,bercak ungu,bercak ungu,0.7663,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164320_jpg.rf.10244.jpg,bercak ungu,bercak ungu,0.9861,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164320_jpg.rf.10245.jpg,bercak ungu,bercak ungu,0.7876,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164404_jpg.rf.10246.jpg,bercak ungu,bercak ungu,0.8881,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164404_jpg.rf.10247.jpg,bercak ungu,bercak ungu,0.9628,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164404_jpg.rf.10248.jpg,bercak ungu,bercak ungu,0.9436,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164404_jpg.rf.10249.jpg,bercak ungu,bercak ungu,0.9928,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164404_jpg.rf.1024b.jpg,bercak ungu,bercak ungu,0.9421,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164426_jpg.rf.1024c.jpg,bercak ungu,bercak ungu,0.9694,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164426_jpg.rf.1024d.jpg,bercak ungu,bercak ungu,0.9931,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164426_jpg.rf.1024e.jpg,bercak ungu,bercak ungu,0.8987,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164435_jpg.rf.1024f.jpg,bercak ungu,bercak ungu,0.9971,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164435_jpg.rf.10251.jpg,bercak ungu,bercak ungu,0.9895,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164435_jpg.rf.10253.jpg,bercak ungu,bercak ungu,0.9777,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164503_jpg.rf.1033f.jpg,bercak ungu,bercak ungu,0.7641,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164503_jpg.rf.10340.jpg,bercak ungu,bercak ungu,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164517_jpg.rf.10255.jpg,bercak ungu,bercak ungu,0.8005,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164517_jpg.rf.10256.jpg,bercak ungu,moler,0.5719,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164517_jpg.rf.10257.jpg,bercak ungu,moler,0.8737,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164935_jpg.rf.10258.jpg,bercak ungu,bercak ungu,0.9969,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164935_jpg.rf.10259.jpg,bercak ungu,bercak ungu,0.9151,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_164935_jpg.rf.1025a.jpg,bercak ungu,bercak ungu,0.9799,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165018_jpg.rf.1025b.jpg,bercak ungu,bercak ungu,0.9904,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165018_jpg.rf.1025c.jpg,bercak ungu,bercak ungu,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165018_jpg.rf.1025d.jpg,bercak ungu,bercak ungu,0.9698,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165039_jpg.rf.1025e.jpg,bercak ungu,bercak ungu,0.9954,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165039_jpg.rf.1025f.jpg,bercak ungu,bercak ungu,0.9865,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165039_jpg.rf.10260.jpg,bercak ungu,bercak ungu,0.9966,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165049_jpg.rf.10261.jpg,bercak ungu,bercak ungu,0.995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165049_jpg.rf.10262.jpg,bercak ungu,bercak ungu,0.9866,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165049_jpg.rf.10263.jpg,bercak ungu,bercak ungu,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165104_jpg.rf.10264.jpg,bercak ungu,bercak ungu,0.9861,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165104_jpg.rf.10265.jpg,bercak ungu,bercak ungu,0.995,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165104_jpg.rf.10266.jpg,bercak ungu,bercak ungu,0.986,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165123_jpg.rf.10341.jpg,bercak ungu,moler,0.9985,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165148_jpg.rf.10267.jpg,bercak ungu,bercak ungu,0.9471,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165148_jpg.rf.10268.jpg,bercak ungu,bercak ungu,0.9972,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165148_jpg.rf.10269.jpg,bercak ungu,bercak ungu,0.9879,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165306_jpg.rf.1026a.jpg,bercak ungu,bercak ungu,0.5894,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165306_jpg.rf.1026b.jpg,bercak ungu,bercak ungu,0.865,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165306_jpg.rf.1026c.jpg,bercak ungu,bercak ungu,0.9875,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165708_jpg.rf.1026d.jpg,bercak ungu,bercak ungu,0.5258,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165708_jpg.rf.1026e.jpg,bercak ungu,bercak ungu,0.9669,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165708_jpg.rf.1026f.jpg,bercak ungu,bercak ungu,0.733,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165733_jpg.rf.10342.jpg,bercak ungu,bercak ungu,0.9868,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165754_jpg.rf.1018.jpg,bercak ungu,bercak ungu,0.9894,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165808_jpg.rf.1019.jpg,bercak ungu,bercak ungu,0.9648,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165830_jpg.rf.101a.jpg,bercak ungu,bercak ungu,0.9978,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165845_jpg.rf.10270.jpg,bercak ungu,bercak ungu,0.9984,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165845_jpg.rf.10271.jpg,bercak ungu,moler,0.8413,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165845_jpg.rf.10272.jpg,bercak ungu,bercak ungu,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165902_jpg.rf.10343.jpg,bercak ungu,moler,0.573,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165915_jpg.rf.10344.jpg,bercak ungu,bercak ungu,0.941,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165915_jpg.rf.10345.jpg,bercak ungu,bercak ungu,0.8822,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165925_jpg.rf.10273.jpg,bercak ungu,bercak ungu,0.9988,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165925_jpg.rf.10274.jpg,bercak ungu,bercak ungu,0.9979,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165925_jpg.rf.10275.jpg,bercak ungu,bercak ungu,0.9986,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165937_jpg.rf.10276.jpg,bercak ungu,bercak ungu,0.9975,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_165937_jpg.rf.10278.jpg,bercak ungu,bercak ungu,0.9502,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170017_jpg.rf.10279.jpg,bercak ungu,bercak ungu,0.9526,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170017_jpg.rf.1027a.jpg,bercak ungu,bercak ungu,0.9819,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170017_jpg.rf.1027b.jpg,bercak ungu,bercak ungu,0.922,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170028_jpg.rf.1027d.jpg,bercak ungu,bercak ungu,0.9865,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170241_jpg.rf.1027f.jpg,bercak ungu,bercak ungu,0.9743,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170241_jpg.rf.10280.jpg,bercak ungu,bercak ungu,0.962,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170307_jpg.rf.10282.jpg,bercak ungu,bercak ungu,0.5182,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170307_jpg.rf.10284.jpg,bercak ungu,bercak ungu,0.9775,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170326_jpg.rf.10346.jpg,bercak ungu,bercak ungu,0.989,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170339_jpg.rf.10285.jpg,bercak ungu,bercak ungu,0.9833,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170339_jpg.rf.10286.jpg,bercak ungu,bercak ungu,0.95,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170339_jpg.rf.10287.jpg,bercak ungu,moler,0.4669,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170355_jpg.rf.10288.jpg,bercak ungu,bercak ungu,0.8937,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170355_jpg.rf.10289.jpg,bercak ungu,bercak ungu,0.8048,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\img_20221127_170355_jpg.rf.1028a.jpg,bercak ungu,bercak ungu,0.9654,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102dd.jpg,bercak ungu,bercak ungu,0.8551,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102df.jpg,bercak ungu,bercak ungu,0.8567,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102e1.jpg,bercak ungu,bercak ungu,0.9401,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0008_s01_3_jpg.rf.10351.jpg,bercak ungu,bercak ungu,0.9889,True
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102fb.jpg,bercak ungu,sehat,0.8222,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102fd.jpg,bercak ungu,hawar daun,0.4494,False
+dataset_v3_uji_mentah\uji_sumber\bercak ungu\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102ff.jpg,bercak ungu,bercak ungu,0.845,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_142731_jpg.rf.10b1.jpg,moler,moler,1.0,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_142731_jpg.rf.10b2.jpg,moler,moler,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_142731_jpg.rf.10b3.jpg,moler,moler,0.9981,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144435_jpg.rf.10319.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144652_jpg.rf.10b7.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144652_jpg.rf.10b8.jpg,moler,moler,0.9955,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144652_jpg.rf.10b9.jpg,moler,moler,0.9971,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144748_jpg.rf.107.jpg,moler,moler,0.999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144823_jpg.rf.10ba.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144823_jpg.rf.10bb.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144823_jpg.rf.10bc.jpg,moler,moler,1.0,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144904_jpg.rf.10bd.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144904_jpg.rf.10be.jpg,moler,moler,0.9972,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_144904_jpg.rf.10bf.jpg,moler,moler,0.9987,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145228_jpg.rf.10c0.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145228_jpg.rf.10c1.jpg,moler,moler,0.9991,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145228_jpg.rf.10c2.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145245_jpg.rf.1031a.jpg,moler,moler,0.9983,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145509_jpg.rf.10cf.jpg,moler,moler,0.999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145509_jpg.rf.10d0.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145509_jpg.rf.10d1.jpg,moler,moler,0.9824,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145613_jpg.rf.10d2.jpg,moler,moler,1.0,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145613_jpg.rf.10d3.jpg,moler,moler,1.0,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145613_jpg.rf.10d4.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_145754_jpg.rf.108.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_150157_jpg.rf.109.jpg,moler,moler,0.9977,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_150306_jpg.rf.10a.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_150418_jpg.rf.10ea.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_150418_jpg.rf.10eb.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_150418_jpg.rf.10ec.jpg,moler,moler,0.9904,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151105_jpg.rf.10105.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151105_jpg.rf.10106.jpg,moler,moler,0.9977,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151105_jpg.rf.10107.jpg,moler,moler,0.9971,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151158_jpg.rf.10322.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151239_jpg.rf.1010e.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151239_jpg.rf.1010f.jpg,moler,moler,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151239_jpg.rf.10110.jpg,moler,moler,0.9994,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151656_jpg.rf.1011d.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151656_jpg.rf.1011e.jpg,moler,moler,0.9956,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151656_jpg.rf.1011f.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151717_jpg.rf.10120.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151717_jpg.rf.10121.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151717_jpg.rf.10122.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151918_jpg.rf.1012c.jpg,moler,moler,0.9965,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151918_jpg.rf.1012d.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151918_jpg.rf.1012e.jpg,moler,moler,0.9727,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151933_jpg.rf.1012f.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151933_jpg.rf.10130.jpg,moler,moler,0.9975,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151933_jpg.rf.10131.jpg,moler,moler,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151946_jpg.rf.10132.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_151946_jpg.rf.10134.jpg,moler,moler,0.9986,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152012_jpg.rf.10135.jpg,moler,moler,0.9846,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152012_jpg.rf.10136.jpg,moler,moler,0.9969,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152012_jpg.rf.10137.jpg,moler,moler,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152257_jpg.rf.10147.jpg,moler,moler,0.9448,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152257_jpg.rf.10148.jpg,moler,moler,0.9994,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152257_jpg.rf.10149.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152702_jpg.rf.10328.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152841_jpg.rf.1015f.jpg,moler,moler,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152841_jpg.rf.10160.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152841_jpg.rf.10161.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152857_jpg.rf.10162.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152857_jpg.rf.10163.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_152857_jpg.rf.10164.jpg,moler,moler,0.9984,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153226_jpg.rf.10174.jpg,moler,moler,0.9944,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153226_jpg.rf.10175.jpg,moler,moler,0.8456,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153226_jpg.rf.10176.jpg,moler,moler,0.9979,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153245_jpg.rf.10177.jpg,moler,moler,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153245_jpg.rf.10178.jpg,moler,moler,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153245_jpg.rf.10179.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153355_jpg.rf.1017d.jpg,moler,moler,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153355_jpg.rf.1017e.jpg,moler,moler,0.9489,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153355_jpg.rf.1017f.jpg,moler,moler,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153544_jpg.rf.10183.jpg,moler,moler,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153544_jpg.rf.10184.jpg,moler,moler,0.8177,True
+dataset_v3_uji_mentah\uji_sumber\moler\img_20221127_153544_jpg.rf.10185.jpg,moler,moler,0.9886,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1000_f_762333475_xwa7fg8jal5psshsxbwdpq7r2aqvrtmo_png_jpg.rf.1021.jpg,sehat,sehat,0.9892,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1000_f_762333475_xwa7fg8jal5psshsxbwdpq7r2aqvrtmo_png_jpg.rf.1022.jpg,sehat,sehat,0.9981,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1000_f_762333475_xwa7fg8jal5psshsxbwdpq7r2aqvrtmo_png_jpg.rf.1023.jpg,sehat,sehat,0.9971,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1d60f076531769afb21822cdd78f6a60_png_jpg.rf.1024.jpg,sehat,sehat,0.769,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1d60f076531769afb21822cdd78f6a60_png_jpg.rf.1025.jpg,sehat,sehat,0.9879,True
+dataset_v3_uji_mentah\uji_sumber\sehat\1d60f076531769afb21822cdd78f6a60_png_jpg.rf.1026.jpg,sehat,sehat,0.973,True
+dataset_v3_uji_mentah\uji_sumber\sehat\240_f_776846498_tdnhadnkzv2jd2halnns1fwouobxrdaq_png_jpg.rf.1027.jpg,sehat,sehat,0.9982,True
+dataset_v3_uji_mentah\uji_sumber\sehat\240_f_776846498_tdnhadnkzv2jd2halnns1fwouobxrdaq_png_jpg.rf.1028.jpg,sehat,sehat,0.9958,True
+dataset_v3_uji_mentah\uji_sumber\sehat\240_f_776846498_tdnhadnkzv2jd2halnns1fwouobxrdaq_png_jpg.rf.1029.jpg,sehat,sehat,0.6812,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun1_jpg.rf.102a.jpg,sehat,sehat,0.9468,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun1_jpg.rf.102c.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun1_jpg.rf.102e.jpg,sehat,sehat,0.9915,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun2_jpg.rf.1030.jpg,sehat,sehat,0.9139,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun2_jpg.rf.1031.jpg,sehat,sehat,0.9247,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun2_jpg.rf.1032.jpg,sehat,sehat,0.9917,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun3_jpg.rf.10306.jpg,sehat,sehat,1.0,True
+dataset_v3_uji_mentah\uji_sumber\sehat\daun4_jpg.rf.100.jpg,sehat,sehat,0.9695,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495964_jpg.rf.1028b.jpg,sehat,sehat,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495964_jpg.rf.1028c.jpg,sehat,sehat,0.827,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495964_jpg.rf.1028d.jpg,sehat,sehat,0.9453,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495965_jpg.rf.1028e.jpg,sehat,sehat,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495965_jpg.rf.1028f.jpg,sehat,sehat,0.6933,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495965_jpg.rf.10290.jpg,sehat,sehat,0.867,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495966_jpg.rf.10291.jpg,sehat,sehat,0.7989,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495966_jpg.rf.10292.jpg,sehat,sehat,0.999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495966_jpg.rf.10293.jpg,sehat,sehat,0.8135,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495967_jpg.rf.10294.jpg,sehat,sehat,0.9564,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495967_jpg.rf.10295.jpg,sehat,sehat,0.9865,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495967_jpg.rf.10296.jpg,sehat,sehat,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495968_jpg.rf.10297.jpg,sehat,sehat,0.8146,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495968_jpg.rf.10298.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495968_jpg.rf.10299.jpg,sehat,sehat,0.9784,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495969_jpg.rf.10347.jpg,sehat,sehat,0.9554,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495969_jpg.rf.10348.jpg,sehat,sehat,0.7555,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495969_jpg.rf.10349.jpg,sehat,sehat,0.9954,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029a.jpg,sehat,moler,0.7096,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029b.jpg,sehat,sehat,0.8815,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029c.jpg,sehat,sehat,0.9624,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029d.jpg,sehat,sehat,0.9952,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029e.jpg,sehat,sehat,0.9705,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.1029f.jpg,sehat,sehat,0.9443,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.102a0.jpg,sehat,sehat,0.87,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.102a1.jpg,sehat,sehat,0.8728,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495970_jpg.rf.102a2.jpg,sehat,sehat,0.992,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495971_jpg.rf.102a3.jpg,sehat,sehat,0.9536,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495971_jpg.rf.102a4.jpg,sehat,sehat,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495971_jpg.rf.102a5.jpg,sehat,sehat,0.6048,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495972_jpg.rf.101b.jpg,sehat,sehat,0.7125,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495972_jpg.rf.101c.jpg,sehat,sehat,0.7794,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495972_jpg.rf.101d.jpg,sehat,sehat,0.994,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102a6.jpg,sehat,moler,0.9391,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102a7.jpg,sehat,sehat,0.5667,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102a8.jpg,sehat,sehat,0.5879,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102a9.jpg,sehat,moler,0.7274,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102aa.jpg,sehat,sehat,0.7081,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102ab.jpg,sehat,sehat,0.7669,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102ac.jpg,sehat,sehat,0.9535,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102ad.jpg,sehat,sehat,0.9792,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495973_jpg.rf.102ae.jpg,sehat,sehat,0.9712,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495974_jpg.rf.1034a.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495978_jpg.rf.1034b.jpg,sehat,sehat,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495979_jpg.rf.102af.jpg,sehat,sehat,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495979_jpg.rf.102b0.jpg,sehat,sehat,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495979_jpg.rf.102b1.jpg,sehat,sehat,0.8379,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b2.jpg,sehat,moler,0.8272,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b3.jpg,sehat,sehat,0.9699,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b4.jpg,sehat,sehat,0.9843,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b5.jpg,sehat,moler,0.9508,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b6.jpg,sehat,sehat,0.611,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b7.jpg,sehat,sehat,0.8554,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b8.jpg,sehat,sehat,0.9416,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102b9.jpg,sehat,sehat,0.9798,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495980_jpg.rf.102ba.jpg,sehat,sehat,0.9803,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102bb.jpg,sehat,sehat,0.8998,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102bc.jpg,sehat,sehat,0.874,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102bd.jpg,sehat,moler,0.5373,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102be.jpg,sehat,moler,0.5246,False
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102bf.jpg,sehat,sehat,0.9105,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495981_jpg.rf.102c0.jpg,sehat,sehat,0.969,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495982_jpg.rf.102c1.jpg,sehat,sehat,0.9975,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495982_jpg.rf.102c2.jpg,sehat,sehat,0.9483,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495982_jpg.rf.102c3.jpg,sehat,sehat,0.8925,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495983_jpg.rf.1034c.jpg,sehat,sehat,0.9988,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495984_jpg.rf.1034d.jpg,sehat,sehat,0.9938,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495985_jpg.rf.102c4.jpg,sehat,sehat,0.997,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495985_jpg.rf.102c5.jpg,sehat,sehat,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495985_jpg.rf.102c6.jpg,sehat,sehat,0.9642,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495986_jpg.rf.102c7.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495986_jpg.rf.102c8.jpg,sehat,sehat,0.8196,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495986_jpg.rf.102c9.jpg,sehat,sehat,0.9104,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495987_jpg.rf.102ca.jpg,sehat,sehat,0.9989,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495987_jpg.rf.102cb.jpg,sehat,sehat,0.9461,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495987_jpg.rf.102cc.jpg,sehat,sehat,0.7597,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495988_jpg.rf.102cd.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495988_jpg.rf.102ce.jpg,sehat,sehat,0.9955,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495988_jpg.rf.102cf.jpg,sehat,sehat,0.9934,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495989_jpg.rf.102d0.jpg,sehat,sehat,0.9969,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495989_jpg.rf.102d1.jpg,sehat,sehat,0.9584,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495989_jpg.rf.102d2.jpg,sehat,sehat,0.9968,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d3.jpg,sehat,sehat,0.489,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d4.jpg,sehat,sehat,0.8841,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d5.jpg,sehat,sehat,0.7259,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d6.jpg,sehat,sehat,0.8705,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d7.jpg,sehat,sehat,0.9357,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d8.jpg,sehat,sehat,0.9601,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102d9.jpg,sehat,sehat,0.9874,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102da.jpg,sehat,sehat,0.9889,True
+dataset_v3_uji_mentah\uji_sumber\sehat\snapshot_1726495990_jpg.rf.102db.jpg,sehat,sehat,0.6576,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102dc.jpg,sehat,sehat,0.9038,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102de.jpg,sehat,sehat,0.9973,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0001_s01_3_jpg.rf.102e0.jpg,sehat,sehat,0.9478,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0002_s01_1_jpg.rf.1034e.jpg,sehat,sehat,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e2.jpg,sehat,sehat,0.9614,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e3.jpg,sehat,sehat,0.915,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e4.jpg,sehat,sehat,0.9959,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e5.jpg,sehat,sehat,0.938,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e6.jpg,sehat,sehat,0.9924,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0006_s01_3_jpg.rf.102e7.jpg,sehat,sehat,0.4573,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0007_s01_1_jpg.rf.1034f.jpg,sehat,sehat,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0008_s01_3_jpg.rf.10350.jpg,sehat,sehat,0.9982,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0010_s01_3_jpg.rf.102e8.jpg,sehat,sehat,0.9981,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0010_s01_3_jpg.rf.102e9.jpg,sehat,sehat,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0010_s01_3_jpg.rf.102ea.jpg,sehat,sehat,0.9862,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0011_s01_3_jpg.rf.102ec.jpg,sehat,sehat,0.9894,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0011_s01_3_jpg.rf.102ed.jpg,sehat,sehat,0.9865,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0015_s01_1_jpg.rf.102ee.jpg,sehat,sehat,0.8226,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0015_s01_1_jpg.rf.102ef.jpg,sehat,sehat,0.9995,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0015_s01_1_jpg.rf.102f0.jpg,sehat,sehat,0.9934,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0017_s01_1_jpg.rf.102f1.jpg,sehat,sehat,0.9191,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0017_s01_1_jpg.rf.102f2.jpg,sehat,sehat,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0017_s01_1_jpg.rf.102f3.jpg,sehat,sehat,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0020_s01_1_jpg.rf.102f4.jpg,sehat,sehat,0.9913,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0020_s01_1_jpg.rf.102f5.jpg,sehat,sehat,0.9999,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0020_s01_1_jpg.rf.102f6.jpg,sehat,sehat,1.0,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0022_s01_1_jpg.rf.101f.jpg,sehat,sehat,0.9991,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0023_s01_1_jpg.rf.102f7.jpg,sehat,sehat,0.9945,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0023_s01_1_jpg.rf.102f8.jpg,sehat,sehat,0.9803,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0023_s01_1_jpg.rf.102f9.jpg,sehat,sehat,0.9916,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0024_s01_1_jpg.rf.1020.jpg,sehat,sehat,0.9994,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102fa.jpg,sehat,sehat,0.9946,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102fc.jpg,sehat,sehat,0.9992,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0025_s01_1_jpg.rf.102fe.jpg,sehat,sehat,0.9993,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0026_s01_1_jpg.rf.10300.jpg,sehat,sehat,0.9998,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0026_s01_1_jpg.rf.10301.jpg,sehat,sehat,0.9996,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0026_s01_1_jpg.rf.10302.jpg,sehat,sehat,0.9792,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0037_s01_1_jpg.rf.10303.jpg,sehat,sehat,0.9997,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0037_s01_1_jpg.rf.10304.jpg,sehat,sehat,0.9991,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0037_s01_1_jpg.rf.10305.jpg,sehat,sehat,0.9816,True
+dataset_v3_uji_mentah\uji_sumber\sehat\v006_79_0_00_09_03_11_0_b05_20201210_0046_s01_1_jpg.rf.10352.jpg,sehat,sehat,0.9992,True
