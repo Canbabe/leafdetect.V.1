@@ -122,8 +122,15 @@ detector/views_before_yolo.py
 # ==========================================
 # Dataset baru, salinan sementara, model eksperimen, log training
 # ==========================================
-dataset_*/
-unduhan_dataset/
+# dataset_v3_uji (siap training) dan uji_sumber (ukur akurasi) ikut di-push.
+dataset_gabungan/
+dataset_gabungan_mentah/
+dataset_tambah/
+dataset_tambah_mentah/
+dataset_v3_mentah/
+dataset_v3_uji_mentah/train/
+unduhan_dataset/*
+!unduhan_dataset/SUMBER.md
 _pasang/
 backend/models/kamera/
 backend/models/sebelum_*/
